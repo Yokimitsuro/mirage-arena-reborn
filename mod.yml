@@ -1,0 +1,2218 @@
+title: Mirage Arena Reborn
+originalAuthor: Yokimitsuro
+description: Mirage Arena Multiplayer on Windows for Steam and Epic Games.
+game: bbs
+assets:
+- name: scripts/bbspspnet_activate.lua
+  method: copy
+  source:
+  - name: scripts/bbspspnet_activate.lua
+- name: scripts/io_packages/BBSPSPNet.dll
+  method: copy
+  source:
+  - name: scripts/io_packages/BBSPSPNet.dll
+- name: arc/pc/p10lobby.arc
+  method: copy
+  source:
+  - name: assets/preparation/base/p10lobby.arc
+- name: arc_es/pc/p10lobby.arc
+  method: copy
+  source:
+  - name: assets/preparation/es/p10lobby.arc
+- name: remastered/arc/pc/p10lobby.arc/JP_p10lobby_arc0.dds
+  method: copy
+  source:
+  - name: assets/challenge-hud/base/JP_p10lobby_arc0.dds
+- name: remastered/arc_es/pc/p10lobby.arc/SP_p10lobby_arc0.dds
+  method: copy
+  source:
+  - name: assets/challenge-hud/es/SP_p10lobby_arc0.dds
+- name: remastered/arc/pc/p10lobby.arc/JP_p10lobby_arc7.dds
+  method: copy
+  source:
+  - name: assets/duel-menu/base/JP_p10lobby_arc7.dds
+- name: remastered/arc_es/pc/p10lobby.arc/SP_p10lobby_arc7.dds
+  method: copy
+  source:
+  - name: assets/duel-menu/es/SP_p10lobby_arc7.dds
+- name: arc/menu/a_menu_00.arc
+  method: copy
+  source:
+  - name: assets/preparation/base/results/a_menu_00.arc
+- name: arc_es/menu/a_menu_00.arc
+  method: copy
+  source:
+  - name: assets/preparation/es/results/a_menu_00.arc
+- name: remastered/arc/menu/a_menu_00.arc/JP_a_menu_00_arc0.png
+  method: copy
+  source:
+  - name: assets/preparation/base/results/JP_a_menu_00_arc0.png
+- name: remastered/arc_es/menu/a_menu_00.arc/SP_a_menu_00_arc0.png
+  method: copy
+  source:
+  - name: assets/preparation/es/results/SP_a_menu_00_arc0.png
+- name: arc_en/pc/p10lobby.arc
+  method: copy
+  source:
+  - name: assets/preparation/en/p10lobby.arc
+- name: remastered/arc_en/pc/p10lobby.arc/US_p10lobby_arc12.dds
+  method: copy
+  source:
+  - name: assets/challenge-hud/en/US_p10lobby_arc12.dds
+- name: remastered/arc_en/pc/p10lobby.arc/US_p10lobby_arc6.dds
+  method: copy
+  source:
+  - name: assets/duel-menu/en/US_p10lobby_arc6.dds
+- name: arc_en/menu/a_menu_00.arc
+  method: copy
+  source:
+  - name: assets/preparation/en/results/a_menu_00.arc
+- name: remastered/arc_en/menu/a_menu_00.arc/US_a_menu_00_arc0.png
+  method: copy
+  source:
+  - name: assets/preparation/en/results/US_a_menu_00_arc0.png
+- name: arc_fr/pc/p10lobby.arc
+  method: copy
+  source:
+  - name: assets/preparation/fr/p10lobby.arc
+- name: remastered/arc_fr/pc/p10lobby.arc/FR_p10lobby_arc12.dds
+  method: copy
+  source:
+  - name: assets/challenge-hud/fr/FR_p10lobby_arc12.dds
+- name: remastered/arc_fr/pc/p10lobby.arc/FR_p10lobby_arc6.dds
+  method: copy
+  source:
+  - name: assets/duel-menu/fr/FR_p10lobby_arc6.dds
+- name: arc_fr/menu/a_menu_00.arc
+  method: copy
+  source:
+  - name: assets/preparation/fr/results/a_menu_00.arc
+- name: remastered/arc_fr/menu/a_menu_00.arc/FR_a_menu_00_arc0.png
+  method: copy
+  source:
+  - name: assets/preparation/fr/results/FR_a_menu_00_arc0.png
+- name: arc_it/pc/p10lobby.arc
+  method: copy
+  source:
+  - name: assets/preparation/it/p10lobby.arc
+- name: remastered/arc_it/pc/p10lobby.arc/IT_p10lobby_arc9.dds
+  method: copy
+  source:
+  - name: assets/challenge-hud/it/IT_p10lobby_arc9.dds
+- name: remastered/arc_it/pc/p10lobby.arc/IT_p10lobby_arc2.dds
+  method: copy
+  source:
+  - name: assets/duel-menu/it/IT_p10lobby_arc2.dds
+- name: arc_it/menu/a_menu_00.arc
+  method: copy
+  source:
+  - name: assets/preparation/it/results/a_menu_00.arc
+- name: remastered/arc_it/menu/a_menu_00.arc/IT_a_menu_00_arc0.png
+  method: copy
+  source:
+  - name: assets/preparation/it/results/IT_a_menu_00_arc0.png
+- name: arc_de/pc/p10lobby.arc
+  method: copy
+  source:
+  - name: assets/preparation/de/p10lobby.arc
+- name: remastered/arc_de/pc/p10lobby.arc/GR_p10lobby_arc9.dds
+  method: copy
+  source:
+  - name: assets/challenge-hud/de/GR_p10lobby_arc9.dds
+- name: remastered/arc_de/pc/p10lobby.arc/GR_p10lobby_arc1.dds
+  method: copy
+  source:
+  - name: assets/duel-menu/de/GR_p10lobby_arc1.dds
+- name: arc_de/menu/a_menu_00.arc
+  method: copy
+  source:
+  - name: assets/preparation/de/results/a_menu_00.arc
+- name: remastered/arc_de/menu/a_menu_00.arc/GR_a_menu_00_arc0.png
+  method: copy
+  source:
+  - name: assets/preparation/de/results/GR_a_menu_00_arc0.png
+- name: arc_en/menu/a_area_tm2.arc
+  method: copy
+  source:
+  - name: assets/preparation/map-preview/arc_en/menu/a_area_tm2.arc
+- name: remastered/arc_en/menu/a_area_tm2.arc/US_a_area_tm2_arc0.dds
+  method: copy
+  source:
+  - name: assets/preparation/map-preview/remastered/arc_en/menu/a_area_tm2.arc/US_a_area_tm2_arc0.dds
+- name: remastered/arc/menu/a_smpl_top.arc/JP_a_smpl_top_arc1.dds
+  method: copy
+  source:
+  - name: assets/duel-menu/JP_a_smpl_top_arc1.dds
+- name: remastered/arc/menu/a_cockpit_2.arc/JP_a_cockpit_2_arc7.dds
+  method: copy
+  multi:
+  - name: remastered/arc_es/menu/a_cockpit_2.arc/SP_a_cockpit_2_arc0.dds
+  - name: remastered/arc_en/menu/a_cockpit_2.arc/US_a_cockpit_2_arc8.dds
+  - name: remastered/arc_de/menu/a_cockpit_2.arc/GR_a_cockpit_2_arc7.dds
+  - name: remastered/arc_fr/menu/a_cockpit_2.arc/FR_a_cockpit_2_arc2.dds
+  - name: remastered/arc_it/menu/a_cockpit_2.arc/IT_a_cockpit_2_arc0.dds
+  source:
+  - name: assets/arena-portraits/ventus-2.dds
+- name: remastered/arc/menu/a_cockpit_2.arc/JP_a_cockpit_2_arc0.dds
+  method: copy
+  multi:
+  - name: remastered/arc_es/menu/a_cockpit_2.arc/SP_a_cockpit_2_arc8.dds
+  - name: remastered/arc_en/menu/a_cockpit_2.arc/US_a_cockpit_2_arc7.dds
+  - name: remastered/arc_de/menu/a_cockpit_2.arc/GR_a_cockpit_2_arc0.dds
+  - name: remastered/arc_fr/menu/a_cockpit_2.arc/FR_a_cockpit_2_arc1.dds
+  - name: remastered/arc_it/menu/a_cockpit_2.arc/IT_a_cockpit_2_arc8.dds
+  source:
+  - name: assets/arena-portraits/aqua-2.dds
+- name: remastered/arc/menu/a_cockpit_2.arc/JP_a_cockpit_2_arc8.dds
+  method: copy
+  multi:
+  - name: remastered/arc_es/menu/a_cockpit_2.arc/SP_a_cockpit_2_arc7.dds
+  - name: remastered/arc_en/menu/a_cockpit_2.arc/US_a_cockpit_2_arc6.dds
+  - name: remastered/arc_de/menu/a_cockpit_2.arc/GR_a_cockpit_2_arc8.dds
+  - name: remastered/arc_fr/menu/a_cockpit_2.arc/FR_a_cockpit_2_arc0.dds
+  - name: remastered/arc_it/menu/a_cockpit_2.arc/IT_a_cockpit_2_arc1.dds
+  source:
+  - name: assets/arena-portraits/terra-2.dds
+- name: remastered/arc/menu/a_cockpit_4.arc/JP_a_cockpit_4_arc1.dds
+  method: copy
+  multi:
+  - name: remastered/arc_es/menu/a_cockpit_4.arc/SP_a_cockpit_4_arc0.dds
+  - name: remastered/arc_en/menu/a_cockpit_4.arc/US_a_cockpit_4_arc7.dds
+  - name: remastered/arc_de/menu/a_cockpit_4.arc/GR_a_cockpit_4_arc1.dds
+  - name: remastered/arc_fr/menu/a_cockpit_4.arc/FR_a_cockpit_4_arc7.dds
+  - name: remastered/arc_it/menu/a_cockpit_4.arc/IT_a_cockpit_4_arc5.dds
+  source:
+  - name: assets/arena-portraits/ventus-4.dds
+- name: remastered/arc/menu/a_cockpit_4.arc/JP_a_cockpit_4_arc0.dds
+  method: copy
+  multi:
+  - name: remastered/arc_es/menu/a_cockpit_4.arc/SP_a_cockpit_4_arc7.dds
+  - name: remastered/arc_en/menu/a_cockpit_4.arc/US_a_cockpit_4_arc6.dds
+  - name: remastered/arc_de/menu/a_cockpit_4.arc/GR_a_cockpit_4_arc0.dds
+  - name: remastered/arc_fr/menu/a_cockpit_4.arc/FR_a_cockpit_4_arc6.dds
+  - name: remastered/arc_it/menu/a_cockpit_4.arc/IT_a_cockpit_4_arc7.dds
+  source:
+  - name: assets/arena-portraits/aqua-4.dds
+- name: remastered/arc/menu/a_cockpit_4.arc/JP_a_cockpit_4_arc7.dds
+  method: copy
+  multi:
+  - name: remastered/arc_es/menu/a_cockpit_4.arc/SP_a_cockpit_4_arc6.dds
+  - name: remastered/arc_en/menu/a_cockpit_4.arc/US_a_cockpit_4_arc0.dds
+  - name: remastered/arc_de/menu/a_cockpit_4.arc/GR_a_cockpit_4_arc7.dds
+  - name: remastered/arc_fr/menu/a_cockpit_4.arc/FR_a_cockpit_4_arc5.dds
+  - name: remastered/arc_it/menu/a_cockpit_4.arc/IT_a_cockpit_4_arc6.dds
+  source:
+  - name: assets/arena-portraits/terra-4.dds
+- name: remastered/arc/menu/a_cockpit_2.arc/JP_a_cockpit_2_arc2.dds
+  method: copy
+  multi:
+  - name: remastered/arc/menu/a_cockpit_3.arc/JP_a_cockpit_3_arc1.dds
+  source:
+  - name: assets/arena-announcements/base.dds
+- name: remastered/arc_es/menu/a_cockpit_2.arc/SP_a_cockpit_2_arc2.dds
+  method: copy
+  source:
+  - name: assets/arena-announcements/es-2.dds
+- name: remastered/arc_es/menu/a_cockpit_3.arc/SP_a_cockpit_3_arc1.dds
+  method: copy
+  source:
+  - name: assets/arena-announcements/es-3.dds
+- name: remastered/arc_en/menu/a_cockpit_2.arc/US_a_cockpit_2_arc1.dds
+  method: copy
+  multi:
+  - name: remastered/arc_en/menu/a_cockpit_3.arc/US_a_cockpit_3_arc1.dds
+  source:
+  - name: assets/arena-announcements/en.dds
+- name: remastered/arc_fr/menu/a_cockpit_2.arc/FR_a_cockpit_2_arc4.dds
+  method: copy
+  source:
+  - name: assets/arena-announcements/fr-2.dds
+- name: remastered/arc_fr/menu/a_cockpit_3.arc/FR_a_cockpit_3_arc1.dds
+  method: copy
+  source:
+  - name: assets/arena-announcements/fr-3.dds
+- name: remastered/arc_it/menu/a_cockpit_2.arc/IT_a_cockpit_2_arc3.dds
+  method: copy
+  multi:
+  - name: remastered/arc_it/menu/a_cockpit_3.arc/IT_a_cockpit_3_arc1.dds
+  source:
+  - name: assets/arena-announcements/it.dds
+- name: remastered/arc_de/menu/a_cockpit_2.arc/GR_a_cockpit_2_arc2.dds
+  method: copy
+  multi:
+  - name: remastered/arc_de/menu/a_cockpit_3.arc/GR_a_cockpit_3_arc1.dds
+  source:
+  - name: assets/arena-announcements/de.dds
+- name: remastered/arc/system/common_vs.arc/JP_common_vs_arc1.dds
+  method: copy
+  multi:
+  - name: remastered/arc/system/common_vs.arc/JP_common_vs_arc2.dds
+  - name: remastered/arc/system/common_vs.arc/JP_common_vs_arc3.dds
+  source:
+  - name: assets/arena-symbols/hidden-command.dds
+- name: remastered/arc/menu/a_cockpit_2.arc/JP_a_cockpit_2_arc1.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/base/score-2.dds
+- name: remastered/arc/menu/a_cockpit_3.arc/JP_a_cockpit_3_arc0.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/base/score-3.dds
+- name: remastered/arc/pc/p10lobby.arc/JP_p10lobby_arc2.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/base/connection.dds
+- name: remastered/arc_es/menu/a_cockpit_2.arc/SP_a_cockpit_2_arc1.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/es/score-2.dds
+- name: remastered/arc_es/menu/a_cockpit_3.arc/SP_a_cockpit_3_arc0.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/es/score-3.dds
+- name: remastered/arc_es/pc/p10lobby.arc/SP_p10lobby_arc6.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/es/connection.dds
+- name: remastered/arc_en/menu/a_cockpit_2.arc/US_a_cockpit_2_arc0.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/en/score-2.dds
+- name: remastered/arc_en/menu/a_cockpit_3.arc/US_a_cockpit_3_arc0.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/en/score-3.dds
+- name: remastered/arc_en/pc/p10lobby.arc/US_p10lobby_arc4.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/en/connection.dds
+- name: remastered/arc_fr/menu/a_cockpit_2.arc/FR_a_cockpit_2_arc3.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/fr/score-2.dds
+- name: remastered/arc_fr/menu/a_cockpit_3.arc/FR_a_cockpit_3_arc0.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/fr/score-3.dds
+- name: remastered/arc_fr/pc/p10lobby.arc/FR_p10lobby_arc4.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/fr/connection.dds
+- name: remastered/arc_it/menu/a_cockpit_2.arc/IT_a_cockpit_2_arc2.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/it/score-2.dds
+- name: remastered/arc_it/menu/a_cockpit_3.arc/IT_a_cockpit_3_arc0.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/it/score-3.dds
+- name: remastered/arc_it/pc/p10lobby.arc/IT_p10lobby_arc1.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/it/connection.dds
+- name: remastered/arc_de/menu/a_cockpit_2.arc/GR_a_cockpit_2_arc1.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/de/score-2.dds
+- name: remastered/arc_de/menu/a_cockpit_3.arc/GR_a_cockpit_3_arc0.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/de/score-3.dds
+- name: remastered/arc_de/pc/p10lobby.arc/GR_p10lobby_arc7.dds
+  method: copy
+  source:
+  - name: assets/arena-symbols/de/connection.dds
+- name: kh1fx/he00_05.fx
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/he00_05.fx
+- name: kh1fx/he00_05.torch
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/he00_05.torch
+- name: kh1fx/he00_05.wall
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/he00_05.wall
+- name: kh1fx/he00_05b.fx
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/he00_05b.fx
+- name: kh1fx/remastered/he00_05.mdls/-bb7d0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/he00_05.mdls/-bb7d0.dds
+- name: kh1fx/remastered/he00_05.mdls/-c38a0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/he00_05.mdls/-c38a0.dds
+- name: kh1fx/remastered/he00_05b.mdls/-cadb0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/he00_05b.mdls/-cadb0.dds
+- name: kh1fx/remastered/he00_05b.mdls/-cf1d0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/he00_05b.mdls/-cf1d0.dds
+- name: kh1fx/remastered/he00_05b.mdls/-d7dd0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/he00_05b.mdls/-d7dd0.dds
+- name: lua/b01vs00.lub
+  method: copy
+  source:
+  - name: assets/story-fights/lua/b01vs00.lub
+- name: arc/gimmick/g13vs00.arc
+  method: copy
+  source:
+  - name: assets/christmas-lobby/arc/gimmick/g13vs00.arc
+- name: christmas/tree.mp4
+  method: copy
+  source:
+  - name: assets/christmas-lobby/christmas/tree.mp4
+- name: arc/menu/camp.arc
+  method: copy
+  source:
+  - name: assets/preferences/base/camp.arc
+- name: arc_es/menu/camp.arc
+  method: copy
+  source:
+  - name: assets/preferences/es/camp.arc
+- name: arc_en/menu/camp.arc
+  method: copy
+  source:
+  - name: assets/preferences/en/camp.arc
+- name: arc_fr/menu/camp.arc
+  method: copy
+  source:
+  - name: assets/preferences/fr/camp.arc
+- name: arc_it/menu/camp.arc
+  method: copy
+  source:
+  - name: assets/preferences/it/camp.arc
+- name: arc_de/menu/camp.arc
+  method: copy
+  source:
+  - name: assets/preferences/de/camp.arc
+- name: arc/boss/b01ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/boss/b01ex00.arc
+- name: arc/boss/b12ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/boss/b12ex00.arc
+- name: arc/boss/b20ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/boss/b20ex00.arc
+- name: arc/boss/b80ex01.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/boss/b80ex01.arc
+- name: arc/boss/b80ex01d.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/boss/b80ex01d.arc
+- name: arc/boss/b80ex02.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/boss/b80ex02.arc
+- name: arc/boss/b80ex02d.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/boss/b80ex02d.arc
+- name: arc/map/vs21.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/map/vs21.arc
+- name: arc/map/vs22.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/map/vs22.arc
+- name: remastered/arc/map/vs23.arc/a_dp_005_00-fep-42.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/a_dp_005_00-fep-42.dds
+- name: arc/map/vs23.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/map/vs23.arc
+- name: remastered/arc/map/vs24.arc/vs_24-txa-11.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-txa-11.dds
+- name: remastered/arc/map/vs24.arc/vs_24-txa-12.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-txa-12.dds
+- name: remastered/arc/map/vs24.arc/vs_24-txa-13.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-txa-13.dds
+- name: remastered/arc/map/vs24.arc/vs_24-txa-14.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-txa-14.dds
+- name: remastered/arc/map/vs24.arc/vs_24-txa-15.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-txa-15.dds
+- name: remastered/arc/map/vs24.arc/vs_24-txa-16.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-txa-16.dds
+- name: remastered/arc/map/vs24.arc/vs_24-txa-17.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-txa-17.dds
+- name: remastered/arc/map/vs24.arc/vs_24-txa-18.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-txa-18.dds
+- name: arc/map/vs24.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/map/vs24.arc
+- name: remastered/arc/map/vs25.arc/a_he_006_00-fep-35.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/a_he_006_00-fep-35.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-27.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-27.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-28.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-28.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-29.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-29.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-30.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-30.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-31.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-31.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-32.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-32.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-33.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-33.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-34.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-34.dds
+- name: arc/map/vs25.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/map/vs25.arc
+- name: arc/menu/a_smpl_aren.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/menu/a_smpl_aren.arc
+- name: arc/preset/vs/vs21ex.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/preset/vs/vs21ex.arc
+- name: arc/preset/vs/vs22ex.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/preset/vs/vs22ex.arc
+- name: arc/preset/vs/vs23ex.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/preset/vs/vs23ex.arc
+- name: arc/preset/vs/vs24ex.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/preset/vs/vs24ex.arc
+- name: arc/preset/vs/vs25ex.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/preset/vs/vs25ex.arc
+- name: arc/system/common.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/system/common.arc
+- name: arc/system/common_vs.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc/system/common_vs.arc
+- name: arc_de/boss/b01ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_de/boss/b01ex00.arc
+- name: arc_de/boss/b12ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_de/boss/b12ex00.arc
+- name: arc_de/boss/b20ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_de/boss/b20ex00.arc
+- name: arc_de/boss/b80ex01.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_de/boss/b80ex01.arc
+- name: arc_de/boss/b80ex02.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_de/boss/b80ex02.arc
+- name: arc_en/boss/b01ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_en/boss/b01ex00.arc
+- name: arc_en/boss/b12ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_en/boss/b12ex00.arc
+- name: arc_en/boss/b20ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_en/boss/b20ex00.arc
+- name: arc_en/boss/b80ex01.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_en/boss/b80ex01.arc
+- name: arc_en/boss/b80ex02.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_en/boss/b80ex02.arc
+- name: arc_es/boss/b01ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_es/boss/b01ex00.arc
+- name: arc_es/boss/b12ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_es/boss/b12ex00.arc
+- name: arc_es/boss/b20ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_es/boss/b20ex00.arc
+- name: arc_es/boss/b80ex01.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_es/boss/b80ex01.arc
+- name: arc_es/boss/b80ex02.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_es/boss/b80ex02.arc
+- name: arc_fr/boss/b01ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_fr/boss/b01ex00.arc
+- name: arc_fr/boss/b12ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_fr/boss/b12ex00.arc
+- name: arc_fr/boss/b20ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_fr/boss/b20ex00.arc
+- name: arc_fr/boss/b80ex01.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_fr/boss/b80ex01.arc
+- name: arc_fr/boss/b80ex02.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_fr/boss/b80ex02.arc
+- name: arc_it/boss/b01ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_it/boss/b01ex00.arc
+- name: arc_it/boss/b12ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_it/boss/b12ex00.arc
+- name: arc_it/boss/b20ex00.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_it/boss/b20ex00.arc
+- name: arc_it/boss/b80ex01.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_it/boss/b80ex01.arc
+- name: arc_it/boss/b80ex02.arc
+  method: copy
+  source:
+  - name: assets/story-fights/arc_it/boss/b80ex02.arc
+- name: kh1fx/remastered/texcommon.dpd/-11120.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/texcommon.dpd/-11120.dds
+- name: kh1fx/remastered/texcommon.dpd/-12540.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/texcommon.dpd/-12540.dds
+- name: kh1fx/remastered/texcommon.dpd/-14960.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/texcommon.dpd/-14960.dds
+- name: kh1fx/remastered/texcommon.dpd/-18d80.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/texcommon.dpd/-18d80.dds
+- name: kh1fx/remastered/texcommon.dpd/-1e5c0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/texcommon.dpd/-1e5c0.dds
+- name: kh1fx/remastered/texcommon.dpd/-209e0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/texcommon.dpd/-209e0.dds
+- name: kh1fx/remastered/texcommon.dpd/-_NoName.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/texcommon.dpd/-_NoName.dds
+- name: kh1fx/remastered/texcommon.dpd/-a0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/texcommon.dpd/-a0.dds
+- name: kh1fx/remastered/texcommon.dpd/-c4c0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/texcommon.dpd/-c4c0.dds
+- name: kh1fx/remastered/texcommon.dpd/-ed00.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/texcommon.dpd/-ed00.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-102170.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-102170.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-106590.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-106590.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-119120.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-119120.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-11d540.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-11d540.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-121960.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-121960.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-123d80.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-123d80.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-1281a0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-1281a0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-13a1d0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-13a1d0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-13c5f0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-13c5f0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-13da10.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-13da10.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-141e30.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-141e30.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-146250.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-146250.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-16ff10.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-16ff10.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-174330.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-174330.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-175750.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-175750.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-179b70.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-179b70.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-17bf90.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-17bf90.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-1803b0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-1803b0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-1847d0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-1847d0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-1acf70.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-1acf70.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-1b1390.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-1b1390.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-1b37b0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-1b37b0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-1b7bd0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-1b7bd0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-1c0ac0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-1c0ac0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-1c4ee0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-1c4ee0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-1c9300.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-1c9300.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-1cb720.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-1cb720.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-1f29f0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-1f29f0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-1f7740.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-1f7740.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-1fbb60.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-1fbb60.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-1fdf80.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-1fdf80.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-20add0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-20add0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-233990.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-233990.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-237db0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-237db0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-23c1d0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-23c1d0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-2405f0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-2405f0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-25e4a0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-25e4a0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-2608c0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-2608c0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-262ce0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-262ce0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-267100.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-267100.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-269520.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-269520.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-26a940.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-26a940.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-26ed60.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-26ed60.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-273180.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-273180.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-29b6b0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-29b6b0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-29fad0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-29fad0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-2a3ef0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-2a3ef0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-2a8310.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-2a8310.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-2cc540.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-2cc540.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-2d0960.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-2d0960.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-2d4d80.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-2d4d80.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-2d91a0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-2d91a0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-2f95c0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-2f95c0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-315fc0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-315fc0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-31ba70.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-31ba70.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-31fe90.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-31fe90.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-3242b0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-3242b0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-337450.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-337450.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-338870.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-338870.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-33cc90.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-33cc90.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-3424d0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-3424d0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-3698a0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-3698a0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-36dcc0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-36dcc0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-3700e0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-3700e0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-380920.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-380920.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-384d40.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-384d40.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-389160.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-389160.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-38a580.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-38a580.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-38c9a0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-38c9a0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-3a4620.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-3a4620.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-3a8a40.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-3a8a40.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-3ace60.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-3ace60.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-3b1280.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-3b1280.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-dd6b0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-dd6b0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-e6440.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-e6440.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-ea860.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-ea860.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-ecc80.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-ecc80.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-ef0a0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-ef0a0.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-fd930.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-fd930.dds
+- name: kh1fx/remastered/xa_ex_3000.mdls/-ffd50.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/xa_ex_3000.mdls/-ffd50.dds
+- name: kh1fx/texcommon.dpd
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/texcommon.dpd
+- name: kh1fx/xa_ex_3000.att
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/xa_ex_3000.att
+- name: kh1fx/ex25.cue
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/ex25.cue
+- name: kh1fx/ex24.cue
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/ex24.cue
+- name: kh1fx/aq_mirror.prop
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/aq_mirror.prop
+- name: kh1fx/aq_mirror.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/aq_mirror.dds
+- name: kh1fx/he_007.fx
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/he_007.fx
+- name: kh1fx/remastered/he_007.mdls/-1a2e0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/he_007.mdls/-1a2e0.dds
+- name: kh1fx/remastered/he_007.mdls/-2a700.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/he_007.mdls/-2a700.dds
+- name: kh1fx/remastered/he_007.mdls/-2eb20.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/he_007.mdls/-2eb20.dds
+- name: kh1fx/remastered/he_007.mdls/-2ff40.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/he_007.mdls/-2ff40.dds
+- name: kh1fx/remastered/he_007.mdls/-32360.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/he_007.mdls/-32360.dds
+- name: kh1fx/remastered/he_007.mdls/-34780.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/he_007.mdls/-34780.dds
+- name: kh1fx/remastered/he_007.mdls/-36ba0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/he_007.mdls/-36ba0.dds
+- name: kh1fx/remastered/he_007.mdls/-37fc0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/he_007.mdls/-37fc0.dds
+- name: kh1fx/remastered/he_007.mdls/-3c3e0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/he_007.mdls/-3c3e0.dds
+- name: kh1fx/remastered/he_007.mdls/-40800.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/he_007.mdls/-40800.dds
+- name: kh1fx/remastered/he_007.mdls/-46040.dds
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/remastered/he_007.mdls/-46040.dds
+- name: kh1fx/xa_ex_3000.fx
+  method: copy
+  source:
+  - name: assets/story-fights/kh1fx/xa_ex_3000.fx
+- name: lua/b01ex00.lub
+  method: copy
+  source:
+  - name: assets/story-fights/lua/b01ex00.lub
+- name: lua/b12ex00.lub
+  method: copy
+  source:
+  - name: assets/story-fights/lua/b12ex00.lub
+- name: lua/b20ex00.lub
+  method: copy
+  source:
+  - name: assets/story-fights/lua/b20ex00.lub
+- name: lua/b60.lub
+  method: copy
+  source:
+  - name: assets/story-fights/lua/b60.lub
+- name: minigame/MirageArena/MABonusData.mbd
+  method: copy
+  source:
+  - name: assets/story-fights/minigame/MirageArena/MABonusData.mbd
+- name: remastered/arc/boss/b01ex00.arc/b23vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b01ex00.arc/b23vs00m-tm2-0.dds
+- name: remastered/arc/boss/b12ex00.arc/b22vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b12ex00.arc/b22vs00m-tm2-0.dds
+- name: remastered/arc/boss/b20ex00.arc/b21vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b20ex00.arc/b21vs00m-tm2-0.dds
+- name: remastered/arc/boss/b80ex01.arc/b24vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex01.arc/b24vs00m-tm2-0.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc0.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc1.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc1.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc10.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc10.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc11.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc11.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc12.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc12.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc2.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc2.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc3.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc3.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc4.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc4.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc5.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc5.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc6.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc6.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc7.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc7.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc8.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc8.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc9.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex01d.arc/JP_b80ex00d_arc9.dds
+- name: remastered/arc/boss/b80ex01d.arc/w19aq00-pmo-13.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex01d.arc/w19aq00-pmo-13.dds
+- name: remastered/arc/boss/b80ex01d.arc/w19aq10-pmo-14.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex01d.arc/w19aq10-pmo-14.dds
+- name: remastered/arc/boss/b80ex02.arc/b25vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02.arc/b25vs00m-tm2-0.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex00d_arc0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/JP_b80ex00d_arc0.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-1.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-1.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-10.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-10.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-11.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-11.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-12.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-12.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-13.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-13.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-14.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-14.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-15.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-15.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-16.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-16.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-17.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-17.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-18.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-18.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-19.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-19.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-2.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-2.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-20.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-20.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-3.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-3.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-4.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-4.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-5.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-5.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-6.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-6.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-7.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-7.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-8.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-8.dds
+- name: remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-9.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/boss/b80ex02d.arc/b80ex02-pmo-9.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-0.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-1.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-1.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-10.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-10.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-11.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-11.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-12.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-12.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-13.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-13.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-14.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-14.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-15.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-15.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-16.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-16.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-17.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-17.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-18.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-18.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-19.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-19.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-2.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-2.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-20.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-20.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-21.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-21.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-22.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-22.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-23.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-23.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-24.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-24.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-25.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-25.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-26.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-26.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-27.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-27.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-28.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-28.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-29.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-29.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-3.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-3.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-30.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-30.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-31.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-31.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-32.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-32.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-33.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-33.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-34.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-34.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-35.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-35.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-36.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-36.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-37.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-37.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-4.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-4.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-5.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-5.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-6.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-6.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-7.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-7.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-8.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-8.dds
+- name: remastered/arc/map/vs21.arc/vs_21-pmp-9.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21-pmp-9.dds
+- name: remastered/arc/map/vs21.arc/vs_21nm0-tm2-38.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs21.arc/vs_21nm0-tm2-38.dds
+- name: remastered/arc/map/vs22.arc/vs_22-pmp-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs22.arc/vs_22-pmp-0.dds
+- name: remastered/arc/map/vs22.arc/vs_22-pmp-1.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs22.arc/vs_22-pmp-1.dds
+- name: remastered/arc/map/vs22.arc/vs_22-pmp-2.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs22.arc/vs_22-pmp-2.dds
+- name: remastered/arc/map/vs22.arc/vs_22-pmp-3.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs22.arc/vs_22-pmp-3.dds
+- name: remastered/arc/map/vs22.arc/vs_22-pmp-4.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs22.arc/vs_22-pmp-4.dds
+- name: remastered/arc/map/vs22.arc/vs_22-pmp-5.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs22.arc/vs_22-pmp-5.dds
+- name: remastered/arc/map/vs22.arc/vs_22-pmp-6.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs22.arc/vs_22-pmp-6.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-0.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-1.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-1.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-10.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-10.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-11.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-11.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-12.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-12.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-13.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-13.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-14.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-14.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-15.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-15.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-16.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-16.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-17.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-17.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-18.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-18.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-19.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-19.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-2.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-2.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-20.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-20.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-21.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-21.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-22.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-22.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-23.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-23.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-24.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-24.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-25.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-25.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-26.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-26.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-27.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-27.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-28.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-28.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-29.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-29.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-3.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-3.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-30.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-30.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-31.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-31.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-32.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-32.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-33.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-33.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-34.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-34.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-35.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-35.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-36.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-36.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-37.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-37.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-38.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-38.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-39.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-39.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-4.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-4.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-40.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-40.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-41.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-41.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-5.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-5.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-6.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-6.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-7.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-7.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-8.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-8.dds
+- name: remastered/arc/map/vs23.arc/vs_23-pmp-9.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs23.arc/vs_23-pmp-9.dds
+- name: remastered/arc/map/vs24.arc/vs_24-pmp-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-pmp-0.dds
+- name: remastered/arc/map/vs24.arc/vs_24-pmp-1.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-pmp-1.dds
+- name: remastered/arc/map/vs24.arc/vs_24-pmp-10.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-pmp-10.dds
+- name: remastered/arc/map/vs24.arc/vs_24-pmp-2.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-pmp-2.dds
+- name: remastered/arc/map/vs24.arc/vs_24-pmp-3.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-pmp-3.dds
+- name: remastered/arc/map/vs24.arc/vs_24-pmp-4.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-pmp-4.dds
+- name: remastered/arc/map/vs24.arc/vs_24-pmp-5.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-pmp-5.dds
+- name: remastered/arc/map/vs24.arc/vs_24-pmp-6.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-pmp-6.dds
+- name: remastered/arc/map/vs24.arc/vs_24-pmp-7.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-pmp-7.dds
+- name: remastered/arc/map/vs24.arc/vs_24-pmp-8.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-pmp-8.dds
+- name: remastered/arc/map/vs24.arc/vs_24-pmp-9.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs24.arc/vs_24-pmp-9.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-0.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-1.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-1.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-10.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-10.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-11.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-11.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-12.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-12.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-13.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-13.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-14.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-14.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-15.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-15.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-16.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-16.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-17.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-17.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-18.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-18.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-19.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-19.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-2.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-2.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-20.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-20.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-21.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-21.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-22.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-22.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-23.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-23.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-24.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-24.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-25.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-25.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-26.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-26.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-3.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-3.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-4.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-4.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-5.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-5.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-6.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-6.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-7.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-7.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-8.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-8.dds
+- name: remastered/arc/map/vs25.arc/vs_25-pmp-9.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/map/vs25.arc/vs_25-pmp-9.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/ar_17-tm2-27.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/menu/a_smpl_aren.arc/ar_17-tm2-27.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/ar_18-tm2-28.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/menu/a_smpl_aren.arc/ar_18-tm2-28.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/ar_19-tm2-29.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/menu/a_smpl_aren.arc/ar_19-tm2-29.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/ar_20-tm2-30.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/menu/a_smpl_aren.arc/ar_20-tm2-30.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/ar_21-tm2-31.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/menu/a_smpl_aren.arc/ar_21-tm2-31.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/arbg_07-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/menu/a_smpl_aren.arc/arbg_07-tm2-0.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/arbg_12-tm2-32.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/menu/a_smpl_aren.arc/arbg_12-tm2-32.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/arbg_13-tm2-33.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/menu/a_smpl_aren.arc/arbg_13-tm2-33.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/arbg_14-tm2-34.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/menu/a_smpl_aren.arc/arbg_14-tm2-34.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/arbg_15-tm2-35.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/menu/a_smpl_aren.arc/arbg_15-tm2-35.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/arbg_16-tm2-36.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc/menu/a_smpl_aren.arc/arbg_16-tm2-36.dds
+- name: remastered/arc_de/boss/b01ex00.arc/b23vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_de/boss/b01ex00.arc/b23vs00m-tm2-0.dds
+- name: remastered/arc_de/boss/b12ex00.arc/b22vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_de/boss/b12ex00.arc/b22vs00m-tm2-0.dds
+- name: remastered/arc_de/boss/b20ex00.arc/b21vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_de/boss/b20ex00.arc/b21vs00m-tm2-0.dds
+- name: remastered/arc_de/boss/b80ex01.arc/b24vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_de/boss/b80ex01.arc/b24vs00m-tm2-0.dds
+- name: remastered/arc_de/boss/b80ex02.arc/b25vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_de/boss/b80ex02.arc/b25vs00m-tm2-0.dds
+- name: remastered/arc_en/boss/b01ex00.arc/b23vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_en/boss/b01ex00.arc/b23vs00m-tm2-0.dds
+- name: remastered/arc_en/boss/b12ex00.arc/b22vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_en/boss/b12ex00.arc/b22vs00m-tm2-0.dds
+- name: remastered/arc_en/boss/b20ex00.arc/b21vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_en/boss/b20ex00.arc/b21vs00m-tm2-0.dds
+- name: remastered/arc_en/boss/b80ex01.arc/b24vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_en/boss/b80ex01.arc/b24vs00m-tm2-0.dds
+- name: remastered/arc_en/boss/b80ex02.arc/b25vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_en/boss/b80ex02.arc/b25vs00m-tm2-0.dds
+- name: remastered/arc_es/boss/b01ex00.arc/b23vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_es/boss/b01ex00.arc/b23vs00m-tm2-0.dds
+- name: remastered/arc_es/boss/b12ex00.arc/b22vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_es/boss/b12ex00.arc/b22vs00m-tm2-0.dds
+- name: remastered/arc_es/boss/b20ex00.arc/b21vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_es/boss/b20ex00.arc/b21vs00m-tm2-0.dds
+- name: remastered/arc_es/boss/b80ex01.arc/b24vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_es/boss/b80ex01.arc/b24vs00m-tm2-0.dds
+- name: remastered/arc_es/boss/b80ex02.arc/b25vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_es/boss/b80ex02.arc/b25vs00m-tm2-0.dds
+- name: remastered/arc_fr/boss/b01ex00.arc/b23vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_fr/boss/b01ex00.arc/b23vs00m-tm2-0.dds
+- name: remastered/arc_fr/boss/b12ex00.arc/b22vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_fr/boss/b12ex00.arc/b22vs00m-tm2-0.dds
+- name: remastered/arc_fr/boss/b20ex00.arc/b21vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_fr/boss/b20ex00.arc/b21vs00m-tm2-0.dds
+- name: remastered/arc_fr/boss/b80ex01.arc/b24vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_fr/boss/b80ex01.arc/b24vs00m-tm2-0.dds
+- name: remastered/arc_fr/boss/b80ex02.arc/b25vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_fr/boss/b80ex02.arc/b25vs00m-tm2-0.dds
+- name: remastered/arc_it/boss/b01ex00.arc/b23vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_it/boss/b01ex00.arc/b23vs00m-tm2-0.dds
+- name: remastered/arc_it/boss/b12ex00.arc/b22vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_it/boss/b12ex00.arc/b22vs00m-tm2-0.dds
+- name: remastered/arc_it/boss/b20ex00.arc/b21vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_it/boss/b20ex00.arc/b21vs00m-tm2-0.dds
+- name: remastered/arc_it/boss/b80ex01.arc/b24vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_it/boss/b80ex01.arc/b24vs00m-tm2-0.dds
+- name: remastered/arc_it/boss/b80ex02.arc/b25vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/story-fights/remastered/arc_it/boss/b80ex02.arc/b25vs00m-tm2-0.dds
+- name: sound/win/bgm/131genei.win32.scd
+  method: copy
+  source:
+  - name: assets/story-fights/sound/win/bgm/131genei.win32.scd
+- name: sound/win/bgm/132sephi.win32.scd
+  method: copy
+  source:
+  - name: assets/story-fights/sound/win/bgm/132sephi.win32.scd
+- name: sound/win/bgm/133xmas.win32.scd
+  method: copy
+  source:
+  - name: assets/christmas-lobby/sound/win/bgm/133xmas.win32.scd
+- name: sound/win/voice/en/battle/vo0195.win32.scd
+  method: copy
+  source:
+  - name: assets/story-fights/sound/win/voice/en/battle/vo0195.win32.scd
+- name: sound/win/se/act/se0493.win32.scd
+  method: copy
+  source:
+  - name: assets/story-fights/sound/win/se/act/se0493.win32.scd
+- name: sound/win/se/act/se0494.win32.scd
+  method: copy
+  source:
+  - name: assets/story-fights/sound/win/se/act/se0494.win32.scd
+- name: sound/win/voice/en/battle/vo0196.win32.scd
+  method: copy
+  source:
+  - name: assets/story-fights/sound/win/voice/en/battle/vo0196.win32.scd
+- name: remastered/arc/map/vs26.arc/a_vs_001_00-fep-46.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/a_vs_001_00-fep-46.dds
+- name: remastered/arc/map/vs26.arc/a_vs_001_00-fep-47.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/a_vs_001_00-fep-47.dds
+- name: remastered/arc/map/vs26.arc/a_vs_001_00-fep-48.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/a_vs_001_00-fep-48.dds
+- name: remastered/arc/map/vs26.arc/vs_26-txa-49.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-txa-49.dds
+- name: remastered/arc/map/vs26.arc/vs_26-txa-50.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-txa-50.dds
+- name: remastered/arc/map/vs26.arc/vs_26-txa-51.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-txa-51.dds
+- name: remastered/arc/map/vs26.arc/vs_26-txa-52.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-txa-52.dds
+- name: remastered/arc/map/vs26.arc/vs_26-txa-53.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-txa-53.dds
+- name: remastered/arc/map/vs26.arc/vs_26-txa-54.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-txa-54.dds
+- name: remastered/arc/map/vs26.arc/vs_26-txa-55.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-txa-55.dds
+- name: remastered/arc/map/vs26.arc/vs_26-txa-56.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-txa-56.dds
+- name: remastered/arc/map/vs26.arc/vs_26-txa-57.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-txa-57.dds
+- name: remastered/arc/map/vs26.arc/vs_26-txa-58.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-txa-58.dds
+- name: remastered/arc/map/vs26.arc/vs_26-txa-59.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-txa-59.dds
+- name: remastered/arc/map/vs26.arc/vs_26-txa-60.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-txa-60.dds
+- name: remastered/arc/map/vs26.arc/vs_26-txa-61.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-txa-61.dds
+- name: remastered/arc/map/vs26.arc/vs_26-txa-62.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-txa-62.dds
+- name: arc/map/vs26.arc
+  method: copy
+  source:
+  - name: assets/christmas-lobby/arc/map/vs26.arc
+- name: arc/preset/vs/vs26aq.arc
+  method: copy
+  source:
+  - name: assets/christmas-lobby/arc/preset/vs/vs26aq.arc
+- name: arc/preset/vs/vs26ex.arc
+  method: copy
+  source:
+  - name: assets/christmas-lobby/arc/preset/vs/vs26ex.arc
+- name: arc/preset/vs/vs26te.arc
+  method: copy
+  source:
+  - name: assets/christmas-lobby/arc/preset/vs/vs26te.arc
+- name: arc/preset/vs/vs26ve.arc
+  method: copy
+  source:
+  - name: assets/christmas-lobby/arc/preset/vs/vs26ve.arc
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-0.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-0.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-1.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-1.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-10.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-10.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-11.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-11.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-12.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-12.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-13.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-13.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-14.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-14.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-15.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-15.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-16.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-16.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-17.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-17.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-18.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-18.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-19.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-19.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-2.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-2.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-20.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-20.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-21.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-21.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-22.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-22.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-23.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-23.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-24.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-24.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-25.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-25.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-26.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-26.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-27.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-27.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-28.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-28.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-29.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-29.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-3.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-3.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-30.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-30.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-31.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-31.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-32.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-32.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-33.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-33.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-34.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-34.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-35.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-35.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-36.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-36.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-37.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-37.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-38.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-38.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-39.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-39.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-4.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-4.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-40.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-40.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-41.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-41.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-42.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-42.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-43.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-43.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-44.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-44.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-45.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-45.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-5.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-5.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-6.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-6.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-7.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-7.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-8.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-8.dds
+- name: remastered/arc/map/vs26.arc/vs_26-pmp-9.dds
+  method: copy
+  source:
+  - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-9.dds
+game: bbs
+logo: icon.png
