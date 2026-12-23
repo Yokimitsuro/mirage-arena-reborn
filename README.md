@@ -34,7 +34,7 @@ the server only accepts the current one.
 ## Credits
 
 - Mod: Yokimitsuro.
-- Christmas lobby: textures and decoration by DaniKH.
+- Christmas lobby: textures and decoration by [DaniKH](https://github.com/DaniKH1).
 - Christmas tree video: ["Rockin' Around The Xemnas Tree"](https://www.youtube.com/watch?v=nHCItjl5zQI)
   by SilverTomMedia, used with permission.
 - Interface library: [Dear ImGui](https://github.com/ocornut/imgui), under its
