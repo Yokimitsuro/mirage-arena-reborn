@@ -16,7 +16,7 @@ This branch (`nswitch-mod`) only has the Switch version. The PC version is in th
 
 ## Installation
 
-You need **OpenKH-NX** 0.7.1 or later on the console.
+You need [**OpenKH-NX**](https://github.com/supersora22/OpenKH-NX) 0.7.1 or later on the console.
 
 1. With the game closed: if you had this mod copied by hand, delete it from the SD card first. In
    `/atmosphere/contents/010090C022978004`, the files `exefs/subsdk2` and `exefs/subsdk3` and, in `romfs`,
