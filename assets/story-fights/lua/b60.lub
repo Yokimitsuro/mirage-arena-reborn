@@ -164,13 +164,13 @@ local function next_state(self)
   self:GotoState(name)
 end
 -- Her KH 0.2 lines (built into her own voice bank, vo195): what she
--- says before Illusion Blizzaga, a barrage or her walk ("line") and defeated
--- ("die"), {voice id, seconds, the motion that says it} each; nil without that
--- bank. Voice ids index the bank like her motions' sound events. b60.PlayVoice
+-- says before Illusion Blizzaga, a barrage or her walk ("line"), among her
+-- decoys ("lost") and defeated ("die"), {voice id, seconds, the motion that says
+-- it} each; nil without that bank. Voice ids index the bank like her motions' sound events. b60.PlayVoice
 -- plays them at her position, but always from bank 108 (Sound.PlayVoice(bank,
 -- id, ...)): point that call at her bank. Returns the line's length (0 when none
 -- plays).
-local VOICES = {line = {{10, 2.24, "901"}}, die = {{75, 1.94}}}
+local VOICES = {line = {{10, 2.24, "901"}}, die = {{75, 1.94}}, lost = {{13, 1.92, "902"}, {15, 2.01, "903"}, {66, 1.51, "904"}, {68, 1.76, "905"}, {73, 1.53, "906"}, {74, 2.04, "907"}}}
 local VOICE_BANK = 195
 -- Optional test trace (off in releases): her states and lines report a code
 -- through Enemy.InitHP on handle 0, which does nothing in the game; a client
@@ -216,6 +216,12 @@ local function voice_ready()
 end
 local function maxf(a, b)
   if a > b then
+    return a
+  end
+  return b
+end
+local function minf(a, b)
+  if a < b then
     return a
   end
   return b
@@ -306,7 +312,8 @@ local function trails_off(self)
   unfx(self.phTrail)
   unfx(self.phWind)
   unfx(self.phStorm)
-  self.phTrail, self.phWind, self.phStorm = nil, nil, nil
+  unfx(self.phCall)
+  self.phTrail, self.phWind, self.phStorm, self.phCall = nil, nil, nil, nil
 end
 -- Ends a step of Sephiroth's, his body back to normal.
 local function settle(self)
@@ -393,9 +400,9 @@ do
       Entity.SetMotionWithSameCheck(self.keyHandle, STAND)
     end
   end
-  -- What touches her: blows, bodies, the lock-on. Avatars: nothing.
+  -- What touches her: blows, bodies, the lock-on. Avatars: nothing, but as decoys.
   local function solid(self, blows, body, lock)
-    if self.phantomClone then
+    if self.phantomClone and not self.phDecoy then
       blows, body, lock = 0, 0, 0
     end
     Entity.EnableDamageColl(self.myHandle, blows)
@@ -552,10 +559,10 @@ do
     pcall(SetBulletAttackParam, handle, self.myHandle, shot.attack)
     Bullet.SetAttacker(handle, self.myHandle)
     Bullet.SetHitAttackEffectName(handle, shot.file, shot.hit)
-    Bullet.SetHitBgEffectName(handle, shot.file, shot.wall)
     -- SetCollision gives the ground and the walls that same sphere: an ice of
     -- two metres broke on the floor before it got anywhere. 0.2's are 15 cm.
     if shot.wall then
+      Bullet.SetHitBgEffectName(handle, shot.file, shot.wall)   -- without a name, the game closes
       pcall(Entity.SetMovementCollRadius, handle, 0.15)
     else
       pcall(Bullet.EnableNoCheckHitBg, handle, 1)
@@ -605,7 +612,8 @@ do
   -- Her strikes. motion (builder's PHANTOM_MOVES), distance: how far from the
   -- target she appears (m), up/upair: how high over it (against a target on the
   -- ground, in the air; none: on the ground), speed and slow: her lunge at it
-  -- (cm/s, cm/s2), lunge: when it starts, turn: until when she turns after the
+  -- (cm/s, cm/s2), lunge: when it starts, brake: when it begins to slow (none: at
+  -- once), gain: how it picks up (none: at once), turn: until when she turns after the
   -- target, gone: when she vanishes, length: the motion's (1/60 s), pre and post:
   -- a lone strike's waits before and after it (s), shot: when she fires.
   local KINDS = {
@@ -621,10 +629,10 @@ do
       gone = 21, length = 62, pre = 0, post = 0},                         -- FuyuTosshinTatekaitengiri
     Kuchu = {motion = "1312", distance = 6.5, up = 1, upair = 1, speed = 500, slow = 1000, lunge = 14, turn = 9,
       gone = 32, length = 66, pre = 0, post = 2},                         -- KuchuTsuki
-    Kiriharai = {motion = "1412", distance = 5, up = 0.8, upair = 1, speed = 1500, slow = 3000, lunge = 8,
-      turn = 14, gone = 39, length = 62, pre = 0.2, post = 0},            -- FuyuFushaKiriharai
-    Tosshin = {motion = "1413", distance = 7, up = 0.5, upair = 1, speed = 1200, slow = 2000, lunge = 18,
-      turn = 19, gone = 42, length = 70, pre = 0.15, post = 0.5},         -- FuyuFushaTosshin
+    Kiriharai = {motion = "1412", distance = 5, up = 0.8, upair = 1, speed = 1500, slow = 3000, lunge = 6,
+      brake = 17, turn = 14, gone = 39, length = 62, pre = 0.2, post = 0},            -- FuyuFushaKiriharai
+    Tosshin = {motion = "1413", distance = 7, up = 0.5, upair = 1, speed = 1200, slow = 2000, lunge = 6,
+      brake = 30, gain = 5000, turn = 19, gone = 42, length = 70, pre = 0.15, post = 0.5},         -- FuyuFushaTosshin
     Shot = {motion = "1414", distance = 7, up = 0.8, upair = 1, speed = 0, slow = 1000, lunge = 0, turn = 31,
       gone = 39, length = 74, pre = 0.2, post = 1, shot = 38},            -- MagicShot
     Bunshin = {motion = "1362", steps = "1302", distance = 6, speed = 700, slow = 1500, lunge = 16, turn = 9.5,
@@ -636,7 +644,7 @@ do
   }
   for _, k in pairs(KINDS) do
     k.steps = STEPS[k.steps or k.motion]
-    k.speed, k.slow = k.speed / 6000, k.slow / 360000   -- m a frame
+    k.speed, k.slow, k.gain = k.speed / 6000, k.slow / 360000, (k.gain or 1e6) / 360000   -- m a frame
   end
   local function carried(k, t)   -- m
     local steps = k.steps
@@ -665,8 +673,9 @@ do
     pcall(bullet, self, x, y, z, yaw, 0, BOLT)
   end
   -- A frame of a strike: her motion's own steps ahead, and from its moment on a
-  -- lunge at the target (along the row, for those in one). Hosts only: a guest's
-  -- copy is moved by the host's.
+  -- lunge at the target (along the row, for those in one), up to CONTACT from it:
+  -- 0.2's bodies stop each other. Hosts only: a guest's copy is moved by the host's.
+  local CONTACT = 0.9
   local function advance(self, k, t, f)
     if t < k.turn and self.phYaw == nil then
       Entity.TurnTargetYDegree(self.myHandle, self.targetHandle, 12)
@@ -680,14 +689,14 @@ do
     local x, y, z = ahead * Math.Sin(yaw), 0, ahead * Math.Cos(yaw)
     Entity.GetWorldPos(self.myPos, self.myHandle)
     if t + f > k.lunge and k.speed > 0 then
-      if self.phLunge == nil then
-        self.phLunge = k.speed
+      Entity.GetWorldPos(self.targetPos, self.targetHandle)
+      local dx = self.targetPos:getx() - self.myPos:getx()
+      local dz = self.targetPos:getz() - self.myPos:getz()
+      if self.phLunge == nil or (k.brake and t < k.turn) then   -- those two aim as she turns
+        self.phLunge = self.phLunge or (k.brake and 0 or k.speed)
         if self.phYaw ~= nil then
           self.phDx, self.phDy, self.phDz = Math.Sin(self.phYaw), 0, Math.Cos(self.phYaw)
         else
-          Entity.GetWorldPos(self.targetPos, self.targetHandle)
-          local dx = self.targetPos:getx() - self.myPos:getx()
-          local dz = self.targetPos:getz() - self.myPos:getz()
           local dy = 0
           if k.up ~= nil then
             dy = self.targetPos:gety() - self.myPos:gety()
@@ -696,8 +705,17 @@ do
           self.phDx, self.phDy, self.phDz = dx / length, dy / length, dz / length
         end
       end
-      x, y, z = x + self.phDx * self.phLunge, self.phDy * self.phLunge, z + self.phDz * self.phLunge
-      self.phLunge = maxf(0, self.phLunge - k.slow * f)
+      if k.brake and t + f <= k.brake then
+        self.phLunge = k.speed - maxf(0, k.speed - self.phLunge - k.gain * f)
+      end
+      local v = self.phLunge
+      if k.brake and dx * self.phDx + dz * self.phDz > 0 then
+        v = minf(v, maxf(0, (Math.Sqrt(dx * dx + dz * dz) - CONTACT) / f))
+      end
+      x, y, z = x + self.phDx * v, self.phDy * v, z + self.phDz * v
+      if k.brake == nil or t + f > k.brake then
+        self.phLunge = maxf(0, self.phLunge - k.slow * f)
+      end
     end
     if k.up ~= nil and self.myPos:gety() + y * f < ground(self) then
       y = (ground(self) - self.myPos:gety()) / f
@@ -823,7 +841,9 @@ do
     avatar.targetHandle = self.targetHandle
     avatar.phantomFloor = self.phantomFloor
     avatar.phUsed = 0
+    avatar.phHer = self
     Enemy.InitHP(handle, CLONE_HP)
+    Enemy.SetNoNetworkHpCheck(handle, 1)   -- theirs is each game's own (PhAvDecoy)
     fade(avatar, 0, 0, 1)
     avatar.phGone = true
     solid(avatar, 0, 0, 0)
@@ -1037,7 +1057,19 @@ do
       self.stack:push(steps[i])
     end
   end
+  -- Her decoys go with whatever ends them, each within 0.15 s (hosts).
+  local function decoys_off(self)
+    self.phDecoys = nil
+    for _, avatar in ipairs(self.phPool or {}) do
+      if avatar.phDecoy then
+        avatar.phOver = Script.Random() * 9
+      end
+    end
+  end
   function chain(self, steps)
+    if self.phDecoys ~= nil then
+      decoys_off(self)
+    end
     self.phStyling = false
     self.stack:clear()
     push(self, steps)
@@ -1265,12 +1297,17 @@ do
   combo("PhKiriage", {{"Kiriage", 0}}, {how = "lone"})
 
   -- Her whirl (BunshinStyleFinish): she and two avatars, a third of a turn
-  -- apart, circle the target, from 9 m in to 7 m, up to 15 m/s for 4.2 s and
+  -- apart, circle the target on their feet (0.2 gives them no height, and its
+  -- motions stand on the floor), from 9 m in to 7 m, up to 15 m/s for 4.2 s and
   -- easing to 5 m/s, ice flying at it from each; at 5.1 s they dash in, up to 20
   -- m/s, and burst. Each spins in Spellweaver's storm: 0.2's effects of these
   -- motions (1415-1417) are named after BBS's own. Nothing hurts her meanwhile.
   -- As she dashes a second burst follows, twice as large and 4 m up.
+  -- The gathering light (CAL0) never ends by itself: 0.2 puts it out 0.87 s into
+  -- her start and 0.71 s into the dash. Left alone it stayed on her and on both
+  -- avatars for the rest of the fight.
   local WHIRL, DASH, SPIN, AGAIN = 306, 68, 56, 40
+  local CALLED, CALLED_AGAIN = 52, 43
   local TWICE = FVECTOR3.new(2, 2, 2)
   local ICE_AT = {0.17, 0.27, 0.37, 0.77, 0.87, 0.97, 1.37, 1.47, 1.57, 1.97, 2.07, 2.17, 2.57, 2.67, 2.77}
   local function storm(self)
@@ -1293,7 +1330,7 @@ do
       weave(self, "405")
       show(self, 0, 0)
       self.phTrail = fx(self, 3, "s_fb_pc_00", "FB_PC_ATR_0", "mune")
-      fx(self, 10, MAGIC, "P_ST_MAG_CAL0_0", "Root")
+      self.phCall = fx(self, 10, MAGIC, "P_ST_MAG_CAL0_0", "Root")
     end,
     OnEndState = function(self)
       trails_off(self)
@@ -1302,6 +1339,10 @@ do
     OnUpdate = function(self, f)
       local t = self.phT
       self.phT = t + f
+      if self.phCall ~= nil and t >= (self.phStep == 3 and CALLED_AGAIN or CALLED) then
+        unfx(self.phCall)
+        self.phCall = nil
+      end
       if self.phStep == 3 then
         -- the dash: in at the target, and gone once she has burst
         local speed = 5 + 65 * t / 60
@@ -1343,7 +1384,7 @@ do
         self.phStorm = nil
         weave(self, "407")
         fx(self, 9, MAGIC, "P_ST_MAG_HAN1_0", "Root")
-        fx(self, 10, MAGIC, "P_ST_MAG_CAL0_0", "Root")
+        self.phCall = fx(self, 10, MAGIC, "P_ST_MAG_CAL0_0", "Root")
         fx(self, 11, MAGIC, "P_ST_MAG_ORA2_0", "mune")
         return
       end
@@ -1358,10 +1399,11 @@ do
       self.phOrbit = self.phOrbit + speed / 60 / radius * f
       Entity.GetWorldPos(self.targetPos, self.targetHandle)
       local x, z = self.targetPos:getx(), self.targetPos:getz()
-      local y = ground(self) + 1.5
+      local y = ground(self) + 1    -- over what lies on the floor, for the walls
       self.WorkVec:set(x, y, z)
       self.targetPos:set(x + radius * Math.Cos(self.phOrbit), y, z + radius * Math.Sin(self.phOrbit))
       Collision.IntersectRayBg(self.targetPos, COLL_KIND_ENEMY, self.WorkVec, self.targetPos)
+      self.targetPos:sety(ground(self))
       -- Moved by her speed, not from place to place: a guest's copy goes on at
       -- it between two rows of the host's.
       Entity.GetWorldPos(self.myPos, self.myHandle)
@@ -1415,10 +1457,10 @@ do
         for i = 1, 2 do
           self.phDone[i] = pick(self)
           if self.phDone[i] ~= nil then
-            place(self, self.phDone[i], base, i * 120, 9, 0, 1.5)
+            place(self, self.phDone[i], base, i * 120, 9, 0)
           end
         end
-        place(self, self, base, 0, 9, 0, 1.5)
+        place(self, self, base, 0, 9, 0)
       elseif self.phT >= FIRST then
         for _, avatar in ipairs(self.phDone) do
           launch(avatar, "PhAvWhirl")
@@ -1433,6 +1475,11 @@ do
   -- the target or across it (way 1: to its right, -1: to its left) at speed
   -- (cm/s) for seconds, facing the target (turn) or her way. near: she leaves
   -- when it comes this close (m).
+  local function face_along(self, dx, dz)
+    Entity.GetRot(self.rot, self.myHandle)
+    self.rot:sety(Math.Atan2(dx, dz))
+    Entity.SetRot(self.myHandle, self.rot)
+  end
   local function action_state(motion, distance, angle, spread, height, speed, seconds, way, turn, near)
     return {
       OnBeginState = function(self)
@@ -1462,10 +1509,7 @@ do
           end
           self.phStep, self.phT = 2, 0
           if not turn then
-            local dx, dz = heading(self, way)
-            Entity.GetRot(self.rot, self.myHandle)
-            self.rot:sety(Math.Atan2(dx, dz))
-            Entity.SetRot(self.myHandle, self.rot)
+            face_along(self, heading(self, way))
           end
           Entity.EnableGravity(self.myHandle, 1)
           Entity.SetRootMoveScale(self.myHandle, 0, 1, 0)
@@ -1483,6 +1527,9 @@ do
           end
           self.WorkVec:set(dx * v, 0, dz * v)
           Entity.SetVelocity(self.myHandle, self.WorkVec)
+          if not turn then        -- across it she goes round it
+            face_along(self, dx, dz)
+          end
           if near ~= nil and length < near and self.phT > 12 then
             return go(self)
           end
@@ -1504,8 +1551,8 @@ do
   add("PhAct59", action_state("008", 8, 0, 0, 0, 1000, 0.55, 0, false))
   -- Bait: she strolls across the target's view; a blow brings her counters
   -- (rows 20, 16 and 17), each answering a blow during the one before.
-  add("PhAct57", action_state("003", 7, 0, 30, 0, 150, 5, 1, true, 1.8), {counter = "PhN20"})
-  add("PhAct58", action_state("003", 7, 0, 30, 0, 150, 5, -1, true, 1.8), {counter = "PhN20"})
+  add("PhAct57", action_state("003", 7, 0, 30, 0, 150, 5, 1, false, 1.8), {counter = "PhN20"})
+  add("PhAct58", action_state("003", 7, 0, 30, 0, 150, 5, -1, false, 1.8), {counter = "PhN20"})
 
   -- Illusion Blizzaga's cast: 10 m away and 5 m up, gone as she casts it.
   local CAST = 20
@@ -1615,6 +1662,219 @@ do
   end
   add("PhRecoil", hurt_state("208", 0.5, 0.6, 0.03))
 
+  -- Her decoys (OtherSelfMagicShot, of the story fight's tree): she walks up to
+  -- the target for two seconds and is gone (Action3_NegativeVoice's row Nega1), and
+  -- then she and seven like her stroll around it. A decoy goes when it is struck,
+  -- when someone comes to it or after ten seconds; she, when someone stays by her,
+  -- to come back elsewhere. Struck herself, all are gone and that was it. If nobody
+  -- finds her in time, her eight strike together out of nowhere.
+  -- {angle from the target's line to her, distance (m), way (1: around the target to
+  -- its right, -1: to its left, 0: ahead, turned by 50 degrees), when (s)}
+  local DECOYS = {{-65, 4, -1, 0}, {35, 4, 1, 0.2}, {15, 6.5, 0, 0.4}, {-50, 8, 1, 0.6}, {-145, 6, 1, 0.1},
+    {115, 5.5, -1, 0.3}, {-165, 5, 0, 0.5}}
+  -- 0.2 gives 18, 12, 6 or 5 s, by difficulty: here by her phase.
+  local SEARCH = {12, 9, 6}
+  local WALK, PACE, STROLL = "003", 64, 100 / 6000   -- its length (1/60 s) and her speed (m a frame)
+  -- 0.2 has the decoys gone at 2 m and her at 5: out of a keyblade's reach here.
+  local TOUCH, CAUGHT, CAUGHT_FOR, BACK, STAY = 1.5, 2.5, 36, 30, 480
+  -- How far the nearest player is (m).
+  local function nearest(self)
+    local best = 1000
+    Entity.GetWorldPos(self.myPos, self.myHandle)
+    for _, who in ipairs({Player.GetPlayers()}) do
+      if who ~= 0 and who ~= NULL_HANDLE then
+        self.WorkVec:set(1000, 0, 1000)
+        Entity.GetWorldPos(self.WorkVec, who)
+        local dx, dz = self.WorkVec:getx() - self.myPos:getx(), self.WorkVec:getz() - self.myPos:getz()
+        local distance = Math.Sqrt(dx * dx + dz * dz)
+        if distance < best then
+          best = distance
+        end
+      end
+    end
+    return best
+  end
+  -- Her walk, saying her "lost" lines one after another, each once until all are
+  -- said: the motion that says one is the walk itself with a voice, so it changes
+  -- as a step ends. Each game chooses its own.
+  local LOST = VOICES and VOICES.lost
+  local function murmur(self, f)
+    if LOST == nil then
+      return pose(self, WALK)
+    end
+    self.phQuiet = (self.phQuiet or 0) - f
+    self.phPace = self.phPace + f
+    if self.phPace < PACE - 4 then
+      return
+    end
+    if self.phQuiet <= 0 then
+      if self.phLines == nil or #self.phLines == 0 then
+        self.phLines = {}
+        for i = 1, #LOST do
+          local slot = Script.Random() * i
+          table.insert(self.phLines, slot - slot % 1 + 1, i)
+        end
+      end
+      local line = LOST[table.remove(self.phLines, 1)]
+      self.phPace, self.phSaying, self.phQuiet = 0, true, line[2] * 60 + 30
+      weave(self, line[3])
+    elseif self.phSaying then
+      self.phPace, self.phSaying = 0, false
+      weave(self, WALK)
+    else
+      self.phPace = self.phPace - PACE
+    end
+  end
+  for _, twin in ipairs({"", "b"}) do
+    add("PhAvDecoy" .. twin, {
+      OnBeginState = function(self)
+        self.phDecoy, self.phStruck, self.phOver, self.phMissed = true, nil, nil, 0
+        -- A blow finds it, and takes nothing from it; its gauge is hers.
+        Enemy.EnableNoCalcDamage(self.myHandle, 1)
+        Enemy.InitHP(self.myHandle, Enemy.GetHpMax(self.phHer.myHandle))
+        still(self)
+        Entity.EnableGravity(self.myHandle, 1)
+        Entity.SetRootMoveScale(self.myHandle, 0, 1, 0)
+        weave(self, WALK)
+        show(self, 1, 0)
+        if self.phWay == 0 and host(self) then
+          Entity.GetRot(self.rot, self.myHandle)
+          local yaw = self.rot:gety() + 50 * PI / 180
+          self.phDx, self.phDz = Math.Sin(yaw), Math.Cos(yaw)
+        end
+      end,
+      OnEndState = function(self)
+        self.phDecoy = false
+        still(self)
+        Enemy.InitHP(self.myHandle, CLONE_HP)
+        Enemy.EnableNoCalcDamage(self.myHandle, 0)
+      end,
+      OnUpdate = function(self, f)
+        self.phT = self.phT + f
+        Enemy.SetHP(self.myHandle, maxf(1, Enemy.GetHp(self.phHer.myHandle)))
+        if not host(self) then
+          if self.phStruck then
+            -- Gone here at once, and the host's follows: unless it was a friend's
+            -- blow, seen here, that missed in their own game.
+            self.phMissed = self.phMissed + f
+            hide(self)
+            if self.phMissed > 90 then
+              self.phStruck, self.phMissed = nil, 0
+              show(self, 1, 0)
+            end
+          end
+          return
+        end
+        if self.phOver ~= nil then
+          self.phOver = self.phOver - f
+        end
+        if self.phStruck or self.phT >= 600 or (self.phOver ~= nil and self.phOver <= 0) or
+            nearest(self) < TOUCH then
+          return self:GotoState("PhAvWait")
+        end
+        local dx, dz = self.phDx, self.phDz
+        if self.phWay ~= 0 then
+          dx, dz = heading(self, self.phWay)
+        end
+        self.WorkVec:set(dx * STROLL, 0, dz * STROLL)
+        Entity.SetVelocity(self.myHandle, self.WorkVec)
+        face_along(self, dx, dz)
+      end
+    })
+  end
+  -- Sends them out, each at its moment. True when it is over (hosts).
+  local function decoys(self, f)
+    local all = self.phDecoys
+    local left = false
+    all.t = all.t + f
+    for i, row in ipairs(DECOYS) do
+      local one = all[i]
+      local at = row[4] * 60 + FIRST
+      if one == nil then
+        left = true
+        if all.t >= at - LEAD then
+          one = {who = pick(self)}
+          all[i] = one
+          if one.who ~= nil then
+            place(self, one.who, all.base, row[1], row[2], 0)
+            one.who.phWay = row[3]
+          end
+        end
+      elseif not one.out then
+        left = true
+        if all.t >= at then
+          one.out = true
+          if one.who ~= nil then
+            launch(one.who, "PhAvDecoy")
+          end
+        end
+      elseif one.who ~= nil and one.who.phDecoy then
+        left = true
+      end
+    end
+    return not left or all.t >= all.limit
+  end
+  add("PhDecoyIn", action_state(WALK, 6.5, 0, 60, 0, 150, 2, 0, true, 3), {firm = true})
+  for _, twin in ipairs({"", "b"}) do
+    add("PhDecoy" .. twin, {
+      OnBeginState = function(self)
+        if self.phDecoys == nil and host(self) then
+          Entity.GetWorldPos(self.targetPos, self.targetHandle)
+          Entity.GetWorldPos(self.myPos, self.myHandle)
+          self.phDecoys = {t = 0, limit = (SEARCH[self.phantomPhase] or SEARCH[1]) * 60,
+            base = Math.Atan2(self.myPos:getz() - self.targetPos:getz(), self.myPos:getx() - self.targetPos:getx())}
+          for _, avatar in ipairs(self.phPool or {}) do
+            avatar.phTaken = nil
+          end
+        end
+        hide(self)
+        still(self)
+        weave(self, STAND)
+        self.phStep, self.phNear = 0, 0
+      end,
+      OnEndState = still,
+      OnUpdate = function(self, f)
+        self.phT = self.phT + f
+        if host(self) and decoys(self, f) then
+          decoys_off(self)
+          return go(self)
+        end
+        if self.phStep == 0 then
+          self.phQuiet = (self.phQuiet or 0) - f
+          if self.phT >= BACK - LEAD then
+            self.phStep = 1
+            if host(self) then
+              place(self, self, self.phDecoys.base, (Script.Random() * 2 - 1) * 180, 8, 0)
+            end
+          end
+          return
+        elseif self.phStep == 1 then
+          if self.phT < BACK then
+            return
+          end
+          self.phStep, self.phT = 2, 0
+          Entity.EnableGravity(self.myHandle, 1)
+          Entity.SetRootMoveScale(self.myHandle, 0, 1, 0)
+          self.phPace, self.phSaying = PACE, true   -- a new step
+          show(self, 1, 0)
+        end
+        murmur(self, f)
+        Entity.TurnTargetYDegree(self.myHandle, self.targetHandle, 10)
+        if not host(self) then
+          return
+        end
+        self.phNear = nearest(self) < CAUGHT and self.phNear + f or 0
+        if self.phNear >= CAUGHT_FOR or self.phT >= STAY then
+          return self:GotoState(twin == "" and "PhDecoyb" or "PhDecoy")
+        end
+        local dx, dz, length = heading(self, 0)
+        local v = length < 1.2 and 0 or STROLL
+        self.WorkVec:set(dx * v, 0, dz * v)
+        Entity.SetVelocity(self.myHandle, self.WorkVec)
+      end
+    })
+  end
+
   -- Her tree. At 70 % and at 30 % HP, once each and in that order, she changes
   -- style: her style's chain, then once Illusion Blizzaga (after the first) or
   -- her eight (after the second). A blow costs her the attack she was at.
@@ -1622,7 +1882,7 @@ do
     "PhN29", "PhAct59", "PhWait02", "PhN31", "PhBunshinShot", "PhL17", "PhL16", "PhL11", "PhWhirlLead",
     "PhWait10"}
   local AFTER_STYLE = {[2] = {"PhLine10", "PhCrystals"}, [3] = {"PhBunshin"}}
-  -- Otherwise its TresRandom: eight options, each once a round, under its
+  -- Otherwise its TresRandom: eight options and her decoys, each once a round, under its
   -- conditions on how much she has attacked and on her phase. count: what it
   -- adds to that (nil: it starts again from nought).
   local LIFTED = {"PhN15", "PhWait20", "PhAct0", "PhAct52", "PhTsuki", "PhWait20"}
@@ -1652,6 +1912,8 @@ do
     {steps = {"PhAct13", "PhWait02", "?Kiriage", "PhWait02", "?Lifted"}, count = 1},
     {steps = {"PhN8", "PhWait10", "PhN9", "PhWait05", "PhN10", "PhWait20", "PhN10", "PhN9", "PhN8", "PhWait20"},
      count = 1},
+    {steps = {"PhDecoyIn", "PhDecoy", "PhWait05", "PhBunshinShot", "PhWait20"}, count = 1,
+     allowed = function(self) return self.phantomCount >= 2 end},
   }
   local function draw(self)
     if #self.phantomBag == 0 then
@@ -1751,14 +2013,16 @@ do
   local damage = b60.OnDamage
   b60.OnDamage = function(self, ...)
     if hers(self) and OWN[self:GetState()] ~= nil then
-      if not self.phantomClone and not self.phGone then
+      local decoy = self.phantomClone and self.phDecoy and not self.phStruck
+      if (decoy or not self.phantomClone) and not self.phGone then
         local ok, value = pcall(Enemy.IsBigDamage, self.myHandle)
         local big = ok and (value == true or value == 1)
-        if host(self) then
-          struck(self, big, Player.GetHandle())
-        else
+        if not host(self) then
           pcall(Bullet.CreateEffectBullet, self.myHandle, "KH1FX", "hit " .. (big and 1 or 0))
+        elseif not decoy then
+          struck(self, big, Player.GetHandle())
         end
+        self.phStruck = decoy
       end
       return 0
     end
@@ -1770,6 +2034,9 @@ do
   b60.OnReflect = function(self, how, who, ...)
     if hers(self) and OWN[self:GetState()] ~= nil then
       if self.phantomClone or not host(self) then
+        if self.phDecoy and host(self) and (how == GUEST_HIT or how == GUEST_HEAVY) then
+          self.phStruck = true
+        end
         return 1
       end
       if how == GUEST_HIT or how == GUEST_HEAVY then
@@ -1813,6 +2080,7 @@ do
       Entity.EnableGravity(self.myHandle, 1)
       show(self, 0, 1)
       drop_crystals(self)
+      self.phDecoys = nil
       if host(self) then
         for _, avatar in ipairs(self.phPool or {}) do
           avatar:GotoState("PhVanish")
@@ -1862,8 +2130,9 @@ end
 --     (se.zone). Fire does nothing to him. Heartless Angel strikes every
 --     player with No Heart's Despondency: 1 HP, every command recharging
 --     (KH1: 1 HP, 0 MP).
---   Hits (KH1's hit handler, L3D1C): only weapon hits move him; magic hurts
---     but neither stops him nor makes him cry out (L385C / L380A). He is
+--   Hits (KH1's hit handler, L3D1C): only weapon hits move him, whatever their
+--     element; magic (and a Shotlock) hurts but neither stops him nor makes him
+--     cry out (L385C / L380A). He is
 --     untouchable while vanished, in Octaslash, Supernova and his darkness
 --     (KH1's flag 64) and armoured (hurt, not stopped) in his leaping slash,
 --     fire columns, flying lunge, raised sword and flinch (L385C's states);
@@ -3451,8 +3720,19 @@ end
 local function fire_hit(self, attr)
   return self.mirrorName == SEPHIROTH and ATK_ATTR_FIRE ~= nil and attr == ATK_ATTR_FIRE
 end
--- A weapon hit (KH1's hit types 1 and 10): the only kind that moves him.
-local function weapon_hit(attr)
+-- A weapon hit (KH1's hit types 1 and 10): the only kind that moves him. By the
+-- command that struck him (the game's table of them, 814900), not by its element:
+-- most styles' combos and finishers have one, and are blows of the keyblade.
+local SE_WEAPONS = {
+  [1] = true,  -- combos (each style's too) and attack commands
+  [4] = true, [5] = true, [8] = true,  -- slides and rolls, guards, counters
+  [7] = true,  -- finishers, D-Links
+}
+local SE_NOT_WEAPONS = {[2] = true, [3] = true, [9] = true, [12] = true}  -- magic, items, Shotlocks, helps
+local function weapon_hit(category, attr)
+  if SE_WEAPONS[category] or SE_NOT_WEAPONS[category] then
+    return SE_WEAPONS[category] == true
+  end
   return ATK_ATTR_PHYSICAL == nil or attr == nil or attr == ATK_ATTR_PHYSICAL
 end
 function se.fireBack(self)
@@ -3467,9 +3747,23 @@ function se.fireBack(self)
     pcall(Enemy.NotifyHp, self.myHandle, self.gaugeId)
   end
 end
+-- A hit of a player's of this client's: the host counts it, a guest tells it.
+function se.hit(self, category, attr)
+  if self.phantomClone or not weapon_hit(category, attr) then
+    return
+  end
+  local ok, value = pcall(Enemy.IsBigDamage, self.myHandle)
+  local big = ok and (value == true or value == 1)
+  if se.host(self) then
+    se.struck(self, big)
+  else
+    pcall(Bullet.CreateEffectBullet, self.myHandle, "KH1FX", "hit " .. (big and 1 or 0))
+  end
+end
 local se_before = b60.OnDamageBefore
 b60.OnDamageBefore = function(self, kind, category, attr, ...)
   if fire_hit(self, attr) then
+    se.hit(self, category, attr)  -- (a burning keyblade does not hurt him, but it stops him)
     local hp = Enemy.GetHp(self.myHandle)
     if self.seFireHp == nil then
       self.seFireHp = hp
@@ -3536,17 +3830,8 @@ b60.OnDamage = function(self, kind, category, attr, ...)
     se.fireBack(self)
     return 0
   end
-  if self.mirrorName == SEPHIROTH and not self.phantomClone and weapon_hit(attr) then
-    local big = false
-    local ok, value = pcall(Enemy.IsBigDamage, self.myHandle)
-    if ok and (value == true or value == 1) then
-      big = true
-    end
-    if se.host(self) then
-      se.struck(self, big)
-    else
-      pcall(Bullet.CreateEffectBullet, self.myHandle, "KH1FX", "hit " .. (big and 1 or 0))
-    end
+  if self.mirrorName == SEPHIROTH then
+    se.hit(self, category, attr)
   end
   if se_damage ~= nil then
     return se_damage(self, kind, category, attr, ...)
@@ -3617,7 +3902,7 @@ end
 -- Test builds only (BOSS_STATE_TRACE): each client logs every state change of
 -- Mirror Aqua and Sephiroth (and their copies) and their death, with HP and
 -- whether it is the host's copy ([BOSS-LOG], through the KH1FX bridge).
-if false then
+if true then
   local function trace(self, text)
     if self.mirrorName == nil then
       return
@@ -3639,4 +3924,4 @@ if false then
     return on_dead(self, ...)
   end
 end
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            

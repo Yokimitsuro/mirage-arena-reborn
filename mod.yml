@@ -1,4 +1,4 @@
-title: Mirage Arena Reborn
+title: Mirage Arena Reborn (R263 test)
 originalAuthor: Yokimitsuro
 description: Mirage Arena Multiplayer on Windows for Steam and Epic Games.
 game: bbs
@@ -326,10 +326,6 @@ assets:
   method: copy
   source:
   - name: assets/story-fights/kh1fx/he00_05.fx
-- name: kh1fx/he00_05.torch
-  method: copy
-  source:
-  - name: assets/story-fights/kh1fx/he00_05.torch
 - name: kh1fx/he00_05.wall
   method: copy
   source:
