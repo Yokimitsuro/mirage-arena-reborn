@@ -44,7 +44,8 @@ happens to you, install `Yokimitsuro/mirage-arena-reborn-lockon-fix` the same wa
 - Christmas lobby: textures and decoration by [DaniKH](https://github.com/DaniKH1).
 - Christmas tree video: ["Rockin' Around The Xemnas Tree"](https://www.youtube.com/watch?v=nHCItjl5zQI)
   by SilverTomMedia, used with permission.
-- Testing: Supersora22 and [DaniKH](https://github.com/DaniKH1).
+- Nintendo Switch compatibility: [Supersora22](https://github.com/supersora22).
+- Testing: [Supersora22](https://github.com/supersora22) and [DaniKH](https://github.com/DaniKH1).
 - Interface library: [Dear ImGui](https://github.com/ocornut/imgui), under its
   [MIT License](third-party/DearImGui-LICENSE.txt).
 
