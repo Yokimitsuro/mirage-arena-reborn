@@ -12,7 +12,7 @@ for **Steam** and **Epic Games**. The PSP let you play it with others; this mod 
 
 - The Mirage Arena's modes with other players: Arena, Versus Battle, Rumble Racing and Command Board.
 - An online lobby where you see the other players, with rooms, chat and D-Links.
-- New Arena fights: Master Eraqus, Vanitas Remnant, the Unknown, Mirror Aqua and Sephiroth.
+- New fights in the Arena. Which ones is at the end, under Spoilers.
 - A Christmas lobby from December 1 to January 10.
 
 ## Installation
@@ -31,7 +31,7 @@ BBS and the Birth by Sleep game data extracted.
 **Updates:** OpenKH tells you when there is a new version. Install it and use **Build and Run** again:
 the server only accepts the current one.
 
-## Lock-on marker missing against Sephiroth?
+## Lock-on marker missing in one of the new fights?
 
 A few computers do not show the lock-on marker or the Shotlock display in that fight. Only if it
 happens to you, install `Yokimitsuro/mirage-arena-reborn-lockon-fix` the same way and enable both.
@@ -39,15 +39,22 @@ happens to you, install `Yokimitsuro/mirage-arena-reborn-lockon-fix` the same wa
 ## Credits
 
 - Mod: Yokimitsuro.
-- Boss renders in the Arena's enemy selection (Master Eraqus, Vanitas Remnant, the Unknown and
-  Mirror Aqua): [DaniKH](https://github.com/DaniKH1).
+- Boss renders in the Arena's enemy selection: [DaniKH](https://github.com/DaniKH1).
 - Christmas lobby: textures and decoration by [DaniKH](https://github.com/DaniKH1).
-- Christmas tree video: ["Rockin' Around The Xemnas Tree"](https://www.youtube.com/watch?v=nHCItjl5zQI)
-  by SilverTomMedia, used with permission.
+- Video by SilverTomMedia, used with permission (which one is under Spoilers).
 - Nintendo Switch compatibility: [Supersora22](https://github.com/supersora22).
 - Testing: [Supersora22](https://github.com/supersora22) and [DaniKH](https://github.com/DaniKH1).
 - Interface library: [Dear ImGui](https://github.com/ocornut/imgui), under its
   [MIT License](third-party/DearImGui-LICENSE.txt).
+
+<details>
+<summary><b>Spoilers</b></summary>
+
+- The new fights: Master Eraqus, Vanitas Remnant, the Unknown, Mirror Aqua and Sephiroth.
+- The Christmas tree plays SilverTomMedia's video
+  ["Rockin' Around The Xemnas Tree"](https://www.youtube.com/watch?v=nHCItjl5zQI).
+
+</details>
 
 ## License
 
