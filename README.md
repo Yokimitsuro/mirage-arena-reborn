@@ -1,52 +1,60 @@
-# Mirage Arena Reborn
+# Mirage Arena Reborn for Nintendo Switch
 
 ![Mirage Arena Reborn](preview.png)
 
-Online multiplayer for the Mirage Arena of **Kingdom Hearts Birth by Sleep Final Mix** on PC,
-for **Steam** and **Epic Games**. The PSP let you play it with others; this mod brings that back.
+Online multiplayer for the Mirage Arena of **Kingdom Hearts Birth by Sleep Final Mix**, on the native
+Switch version of KINGDOM HEARTS HD 1.5+2.5 ReMIX. It uses the same servers as the PC version, so
+Switch and PC players can play together.
 
-> **Unofficial fan project.** Not affiliated with, authorized or endorsed by Square Enix, Disney,
-> Valve or Epic Games. You need your own legal copy of the game.
+This branch (`nswitch-mod`) only has the Switch version. The PC version is in the `main` branch.
 
-## What it has
-
-- The Mirage Arena's modes with other players: Arena, Versus Battle, Rumble Racing and Command Board.
-- An online lobby where you see the other players, with rooms, chat and D-Links.
-- New Arena fights: Master Eraqus, Vanitas Remnant, the Unknown, Mirror Aqua and Sephiroth.
-- A Christmas lobby from December 1 to January 10.
+> **Unofficial fan project.** Not affiliated with, authorized or endorsed by Square Enix, Disney or
+> Nintendo. You need your own legal copy of the game.
+>
+> **It needs a console with custom firmware (Atmosphere), and going online with one can get it banned
+> by Nintendo.** Use it at your own risk.
 
 ## Installation
 
-You need [OpenKH](https://openkh.dev/tool/GUI.ModsManager/) from November 15, 2026 or later, set up for
-the **PC Release** of KH HD 1.5+2.5, with **Panacea** and **Lua Backend 1.9.1** or later installed for
-BBS and the Birth by Sleep game data extracted.
+You need **OpenKH-NX** 0.7.1 or later on the console.
 
-1. Open **OpenKH Mod Manager** and select **Birth by Sleep (BBS)**.
-2. Choose **Mods > Install a new mod**, type `Yokimitsuro/mirage-arena-reborn` and install it.
-3. Disable or remove any other version of this mod (it was called BBS Online).
-4. Enable **Mirage Arena Reborn**, then click **Mod Loader > Build and Run**.
-5. Load a save file with access to the Mirage Arena. Enter the arena, select **Online**, and
-   confirm your own nickname.
+1. With the game closed: if you had this mod copied by hand, delete it from the SD card first. In
+   `/atmosphere/contents/010090C022978004`, the files `exefs/subsdk2` and `exefs/subsdk3` and, in `romfs`,
+   `bbs_first`, `bbs_third` and `bbs_fourth` (`.hed` and `.pkg`), `bbsonline`, `kh1fx` and `Switch`; and the
+   folder `/atmosphere/exefs_patches/BBS Arena`.
+2. Hold **R** on the icon of KINGDOM HEARTS until the homebrew menu appears, and open OpenKH-NX. The first
+   time it asks to read the files of the collection: accept, close everything and open it again the same way.
+   Do not hold R when entering Birth by Sleep from the collection's own menu: it can hang the console.
+3. In **Download**, write `Yokimitsuro/mirage-arena-reborn@nswitch-mod`.
+4. Turn the mod on with **A** and press **+** to build. Leave the app and start the game normally, without R.
+5. Load a save with access to the Mirage Arena, enter it, choose **Online** and write your own nickname.
 
-**Updates:** OpenKH tells you when there is a new version. Install it and use **Build and Run** again:
-the server only accepts the current one.
+**Updates:** use "Look for updates" in OpenKH-NX and build again. The server only accepts the current version.
 
-## Lock-on marker missing against Sephiroth?
+## What is in here
 
-A few computers do not show the lock-on marker or the Shotlock display in that fight. Only if it
-happens to you, install `Yokimitsuro/mirage-arena-reborn-lockon-fix` the same way and enable both.
+| Folder | Content |
+| --- | --- |
+| `mod.yml` | The game files the mod changes |
+| `assets` | Those files, with the game's own names; HD textures in `remastered`. New `.arc` files, and those with more HD textures than the original, end with a table of them |
+| `atmosphere` | The mod's code (`subsdk2`, `subsdk3` and the `.ips` patch), its settings and the effects |
+
+The code is built from the `nswitch-source` branch of the source repository. `subsdk2`, `subsdk3` and the
+`.ips` go together: always update the three from the same build.
 
 ## Credits
 
 - Mod: Yokimitsuro.
+- Switch version: Supersora22.
 - Boss renders in the Arena's enemy selection (Master Eraqus, Vanitas Remnant, the Unknown and
   Mirror Aqua): [DaniKH](https://github.com/DaniKH1).
 - Christmas lobby: textures and decoration by [DaniKH](https://github.com/DaniKH1).
 - Christmas tree video: ["Rockin' Around The Xemnas Tree"](https://www.youtube.com/watch?v=nHCItjl5zQI)
   by SilverTomMedia, used with permission.
-- Testing: Supersora22 and [DaniKH](https://github.com/DaniKH1).
+- Testing: [Supersora22](https://github.com/supersora22) and [DaniKH](https://github.com/DaniKH1).
 - Interface library: [Dear ImGui](https://github.com/ocornut/imgui), under its
   [MIT License](third-party/DearImGui-LICENSE.txt).
+
 
 ## License
 
