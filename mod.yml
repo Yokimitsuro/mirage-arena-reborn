@@ -326,6 +326,14 @@ assets:
   method: copy
   source:
   - name: assets/story-fights/kh1fx/he00_05.fx
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc12.dds
+  method: copy
+  source:
+  - name: assets/lobby/JP_vs01_arc12.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc13.dds
+  method: copy
+  source:
+  - name: assets/lobby/JP_vs01_arc13.dds
 - name: kh1fx/he00_05.wall
   method: copy
   source:
