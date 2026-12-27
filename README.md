@@ -41,6 +41,7 @@ happens to you, install `Yokimitsuro/mirage-arena-reborn-lockon-fix` the same wa
 - Mod: Yokimitsuro.
 - Boss renders in the Arena's enemy selection: [DaniKH](https://github.com/DaniKH1).
 - Christmas lobby: textures and decoration by [DaniKH](https://github.com/DaniKH1).
+- Masks for the armour colours by zones: [DaniKH](https://github.com/DaniKH1).
 - Video by SilverTomMedia, used with permission (which one is under Spoilers).
 - Nintendo Switch compatibility: [Supersora22](https://github.com/supersora22).
 - Testing: [Supersora22](https://github.com/supersora22) and [DaniKH](https://github.com/DaniKH1).
