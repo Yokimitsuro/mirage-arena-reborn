@@ -48,6 +48,7 @@ The code is built from the `nswitch-source` branch of the source repository. `su
 - Switch version: Supersora22.
 - Boss renders in the Arena's enemy selection: [DaniKH](https://github.com/DaniKH1).
 - Christmas lobby: textures and decoration by [DaniKH](https://github.com/DaniKH1).
+- Masks for the armour colours by zones: [DaniKH](https://github.com/DaniKH1).
 - Video by SilverTomMedia, used with permission (which one is under Spoilers).
 - Testing: [Supersora22](https://github.com/supersora22) and [DaniKH](https://github.com/DaniKH1).
 - Interface library: [Dear ImGui](https://github.com/ocornut/imgui), under its
