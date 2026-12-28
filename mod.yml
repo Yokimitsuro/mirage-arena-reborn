@@ -2,6 +2,7 @@ title: Mirage Arena Reborn
 originalAuthor: Yokimitsuro
 description: Mirage Arena Multiplayer on Windows for Steam and Epic Games.
 game: bbs
+logo: icon.png
 assets:
 - name: scripts/bbspspnet_activate.lua
   method: copy
@@ -2218,5 +2219,3 @@ assets:
   method: copy
   source:
   - name: assets/christmas-lobby/remastered/arc/map/vs26.arc/vs_26-pmp-9.dds
-game: bbs
-logo: icon.png
