@@ -27,7 +27,8 @@ You need [**OpenKH-NX**](https://github.com/supersora22/OpenKH-NX) 0.7.1 or late
    Do not hold R when entering Birth by Sleep from the collection's own menu: it can hang the console.
 3. In **Download**, write `Yokimitsuro/mirage-arena-reborn@nswitch-mod`.
 4. Turn the mod on with **A** and press **+** to build. Leave the app and start the game normally, without R.
-5. Load a save with access to the Mirage Arena, enter it, choose **Online** and write your own nickname.
+5. Load a save with access to the Mirage Arena, enter it and choose **Online**. Your nickname is your console user's name and a
+   number until you write one in Preferences, Multiplayer (on Switch 2 the console asks you for it). Save the game to keep it.
 
 **Updates:** use "Look for updates" in OpenKH-NX and build again. The server only accepts the current version.
 
@@ -38,6 +39,7 @@ You need [**OpenKH-NX**](https://github.com/supersora22/OpenKH-NX) 0.7.1 or late
 | `mod.yml` | The game files the mod changes |
 | `assets` | Those files, with the game's own names; HD textures in `remastered`. New `.arc` files, and those with more HD textures than the original, end with a table of them |
 | `atmosphere` | The mod's code (`subsdk2`, `subsdk3` and the `.ips` patch), its settings and the effects |
+| `kaihen` | The same for the native Switch 2 version, with kaiHEN |
 
 The code is built from the `nswitch-source` branch of the source repository. `subsdk2`, `subsdk3` and the
 `.ips` go together: always update the three from the same build.
