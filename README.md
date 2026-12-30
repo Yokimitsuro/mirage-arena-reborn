@@ -31,6 +31,13 @@ BBS and the Birth by Sleep game data extracted.
 **Updates:** OpenKH tells you when there is a new version. Install it and use **Build and Run** again:
 the server only accepts the current one.
 
+## Your armour's colours
+
+In the preferences, on the **Multiplayer** tab, paint your armour whole, by pieces or by zones. **Shared
+code** passes the colours of the zones from one player to another: **Generate** makes a code of 18
+letters from yours, **Copy** and **Paste** use the clipboard and **Apply** shows the colours of the
+code. A code written in the chat is already there when you open the window.
+
 ## Lock-on marker missing in one of the new fights?
 
 A few computers do not show the lock-on marker or the Shotlock display in that fight. Only if it
@@ -42,6 +49,7 @@ happens to you, install `Yokimitsuro/mirage-arena-reborn-lockon-fix` the same wa
 - Boss renders in the Arena's enemy selection: [DaniKH](https://github.com/DaniKH1).
 - Christmas lobby: textures and decoration by [DaniKH](https://github.com/DaniKH1).
 - Masks for the armour colours by zones: [DaniKH](https://github.com/DaniKH1).
+- Shared codes for the armour colours: [DaniKH](https://github.com/DaniKH1).
 - Video by SilverTomMedia, used with permission (which one is under Spoilers).
 - Nintendo Switch compatibility: [Supersora22](https://github.com/supersora22).
 - Testing: [Supersora22](https://github.com/supersora22) and [DaniKH](https://github.com/DaniKH1).
