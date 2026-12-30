@@ -32,6 +32,13 @@ You need [**OpenKH-NX**](https://github.com/supersora22/OpenKH-NX) 0.7.1 or late
 
 **Updates:** use "Look for updates" in OpenKH-NX and build again. The server only accepts the current version.
 
+## Your armour's colours
+
+In the preferences, on the **Multiplayer** tab, paint your armour whole, by pieces or by zones. **Shared
+code** passes the colours of the zones from one player to another: **Generate** makes a code of 18
+letters from yours, pressing **A** on the code opens the console's keyboard to write another player's,
+and **Apply** shows its colours. A code written in the chat is already there when you open the window.
+
 ## What is in here
 
 | Folder | Content |
@@ -51,6 +58,7 @@ The code is built from the `nswitch-source` branch of the source repository. `su
 - Boss renders in the Arena's enemy selection: [DaniKH](https://github.com/DaniKH1).
 - Christmas lobby: textures and decoration by [DaniKH](https://github.com/DaniKH1).
 - Masks for the armour colours by zones: [DaniKH](https://github.com/DaniKH1).
+- Shared codes for the armour colours: [DaniKH](https://github.com/DaniKH1).
 - Video by SilverTomMedia, used with permission (which one is under Spoilers).
 - Testing: [Supersora22](https://github.com/supersora22) and [DaniKH](https://github.com/DaniKH1).
 - Interface library: [Dear ImGui](https://github.com/ocornut/imgui), under its

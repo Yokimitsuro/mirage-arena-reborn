@@ -186,6 +186,16 @@ local function patch(states, class)
     return leave(self, name, ...)
   end
   local init, update, dead = class.OnInit, class.OnUpdate, class.OnDead
+  local guard = class.OnGuard
+  class.OnGuard = function(self, ...)
+    local before = Enemy.GetHp(self.myHandle)
+    local answer = guard(self, ...)
+    local back = Enemy.GetHp(self.myHandle) - before
+    if back > 0 then
+      ask(self, "mended " .. back)
+    end
+    return answer
+  end
   class.OnInit = function(self, handle, ...)
     local answer = init(self, handle, ...)
     if network_guest(self) then
@@ -342,4 +352,4 @@ local chunk = assert(loadstring(original, "=b01ex00"))
 local ok, message = pcall(chunk)
 EntityFactory.Add = register
 assert(ok, message)
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
